@@ -1,0 +1,448 @@
+/* ===========================
+   LUXURY PHONE SHOP
+   style.css - Part 1
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#111;
+    color:#fff;
+    line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+    position:sticky;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#000;
+    box-shadow:0 5px 20px rgba(255,215,0,.2);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:gold;
+}
+
+.logo i{
+    margin-right:8px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+    font-size:17px;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+#cart-count{
+    background:red;
+    color:#fff;
+    padding:2px 8px;
+    border-radius:50%;
+    font-size:12px;
+}
+
+/* HERO */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:60px;
+    color:gold;
+}
+
+.hero p{
+    max-width:700px;
+    margin:20px 0;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:gold;
+    color:#111;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#fff;
+    transform:scale(1.05);
+}
+
+section{
+    padding:80px 8%;
+}
+
+section h2{
+    text-align:center;
+    color:gold;
+    font-size:38px;
+    margin-bottom:30px;
+}
+
+/* ABOUT */
+
+#about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    font-size:18px;
+}
+
+/* SEARCH */
+
+#search{
+    width:100%;
+    max-width:600px;
+    display:block;
+    margin:20px auto 40px;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    font-size:17px;
+    outline:none;
+}
+
+/* PRODUCTS */
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1b1b1b;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 0 15px rgba(255,215,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px gold;
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px;
+    color:gold;
+}
+
+.card p{
+    padding:0 15px;
+    color:#ddd;
+}
+
+.card h4{
+    margin:15px;
+    font-size:24px;
+}
+
+.card button{
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:gold;
+    color:#111;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.card button:hover{
+    background:#fff;
+}
+/* ===========================
+   LUXURY PHONE SHOP
+   style.css - Part 2
+=========================== */
+
+/* CART */
+
+#cart{
+    background:#181818;
+    border-top:2px solid gold;
+}
+
+#cart-items{
+    background:#222;
+    padding:20px;
+    border-radius:12px;
+    min-height:120px;
+    margin-bottom:20px;
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+    border-bottom:1px solid #444;
+}
+
+.cart-item h4{
+    color:gold;
+    margin-bottom:5px;
+}
+
+.remove-btn{
+    background:#d32f2f;
+    color:#fff;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.remove-btn:hover{
+    background:#b71c1c;
+}
+
+#total{
+    color:gold;
+    font-size:28px;
+    font-weight:bold;
+}
+
+#checkout-btn{
+    margin-top:20px;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:gold;
+    color:#111;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#checkout-btn:hover{
+    background:#fff;
+    transform:scale(1.05);
+}
+
+/* CHECKOUT */
+
+#checkout{
+    background:#111;
+}
+
+#order-form{
+    max-width:650px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+#order-form input,
+#order-form textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+}
+
+#order-form textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+#order-form button{
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:gold;
+    color:#111;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#order-form button:hover{
+    background:#fff;
+    transform:scale(1.05);
+}
+
+/* CONTACT */
+
+#contact{
+    background:#181818;
+    text-align:center;
+}
+
+#contact p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+#contact strong{
+    color:gold;
+}
+
+/* FOOTER */
+
+footer{
+    background:#000;
+    color:#aaa;
+    text-align:center;
+    padding:25px;
+    border-top:2px solid gold;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero,
+.card,
+#about,
+#cart,
+#checkout,
+#contact{
+    animation:fadeUp .8s ease;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#000;
+}
+
+::-webkit-scrollbar-thumb{
+    background:gold;
+    border-radius:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav a{
+        margin:8px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    section{
+        padding:60px 20px;
+    }
+
+    .products{
+        grid-template-columns:1fr;
+    }
+
+    .card img{
+        height:220px;
+    }
+
+    .cart-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+}
+
+@media(max-width:500px){
+
+    .logo{
+        font-size:22px;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .btn,
+    #checkout-btn,
+    #order-form button{
+        width:100%;
+        text-align:center;
+    }
+
+    #search{
+        font-size:15px;
+    }
+}
